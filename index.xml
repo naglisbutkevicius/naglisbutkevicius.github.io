@@ -6,8 +6,15 @@
     <description>Recent content on Naglis Butkevicius</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:07:00 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:20:00 +0200</lastBuildDate>
     <atom:link href="https://naglisbutkevicius.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apie mane</title>
+      <link>https://naglisbutkevicius.github.io/about/</link>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 +0200</pubDate>
+      <guid>https://naglisbutkevicius.github.io/about/</guid>
+      <description>&lt;p&gt;Mano vardas Naglis Butkevičius. Padariau šią svetainę.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Antras Post</title>
       <link>https://naglisbutkevicius.github.io/posts/antras-post/</link>
